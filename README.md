@@ -111,6 +111,8 @@ Projects are sorted in **descending order by GitHub Stars_Count**. Each badge li
 - **[towards5gs-helm](https://github.com/Orange-OpenSource/towards5gs-helm)** — Helm charts provided by Orange for orchestrating cloud-native 5G core networks (free5GC, Open5GS) on Kubernetes clusters.
 - **[open5gs-operator](https://github.com/Gradiant/open5gs-operator)** — K8s operator for managing full lifecycle deployments of Open5GS NFs on cloud infrastructure.
 - **[O-RAN SC (Software Community)](https://o-ran-sc.org/)** — Open-source implementation of Near-Real-Time RAN Intelligent Controller (Near-RT RIC), non-RT RIC, and xApps/rApps for radio resource management.
+- **[nr-prb-interference-visualizer](https://github.com/tsebai/nr-prb-interference-visualizer)** - Client-side browser tool (MIT, zero file upload) to inspect 4G LTE and 5G NR uplink PRB interference CSV/Excel counters across 25 to 273 PRBs ([live web tool](https://hicelltek.com/tools/nr-prb-interference-visualizer/)).
+- **[hicelltek-tac-python](https://github.com/tsebai/hicelltek-tac-python)** - Zero-dependency Python client (MIT) with offline 3GPP TS 23.003 IMEI Luhn and GSMA TS.06 Test-ME RBI validation for 4G/5G UE TAC radio capabilities.
 
 ---
 
